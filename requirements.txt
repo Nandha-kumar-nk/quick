@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+prophet
+pmdarima
+holidays
+fastapi
+uvicorn[standard]
+joblib
+matplotlib
+seaborn
+torch
+torchvision
+pyyaml

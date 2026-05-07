@@ -1,0 +1,17 @@
+data:
+  input_file: notebook/my_sales_data.csv
+  date_col: Date
+  state_col: State
+  target_col: Total
+  resample_freq: D
+
+model:
+  forecast_horizon: 56
+  train_ratio: 0.8
+  arima_order: [1, 1, 1]
+  sarima_order: [1, 1, 1, 7]
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  models: models
